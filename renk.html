@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+    <style>
+        .sari{
+            background-color: aqua;
+            padding:20px;
+            height: 1000px;
+        }      
+        .mor {
+            background-color: purple;
+            padding:20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="mor" Bu mavi bir kutudur. </div>
+     <h1>MERHABA</h1>
+     <div  class="sari" Bu sarı bir kutudur. </div> 
+        Lütfen formu doldurunuz:
+        <table> 
+            <table border="1">
+            
+                <tr>
+                    <td>Adınız:</td>
+                    <td> <input type="text"placeholder="Adınızı Giriniz"> <br> <br> </td>
+                </tr>
+                <tr>
+                    <td>Soyadınız:</td>
+                    <td><input type="text"placeholder="Soyadınızı Giriniz"> <br> <br></td>
+                </tr>
+                <tr>
+                    <td>Şifreniz:</td>
+                    <td><input type="password" placeholder="Şifrenizi Giriniz"> <br> <br></td>
+                </tr>
+                <tr>
+                    <td>Mesajınız:</td>
+                    <td><textarea cols="30" rows="10" placeholder="Mesajınızı Giriniz"></textarea> <br> <br></td>   
+                </tr>
+                <tr>
+                    <td>Cinsiyetiniz:</td>
+                    <td>
+                    <input type="radio" name="cinsiyet" value="Erkek"> Erkek <br> 
+                    <input type="radio" name="cinsiyet" value="Kadın"> Kadın <br> <br>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Dosya:</td>
+                    <td><input type="file"> <br> <br></td>
+                </tr>
+            <tr>
+                <td> <img src="resimspor.png" alt="resimspor" width="150"height="100">  </td>
+                <td><select>
+                        <option value="Seçiniz"> Seçiniz </option>
+                        <option value="Matematik"> Matematik </option>
+                        <option value="Müzik"> Müzik </option>
+                        <option value="Spor"> Spor </option>
+                    </select> <br> <br> </td>
+            </tr>
+                <tr>
+                    <td> Alan Seçiniz: </td>
+                    <td>
+                        <input type="checkbox" name="ilgi" value="Futbol"> Futbol <br>
+                     <input type="checkbox" name="ilgi" value="Basketbol"> Basketbol <br>
+                     <input type="checkbox" name="ilgi" value="Voleybol"> Voleybol <br> <br>
+                    </td>           
+                </tr>
+                <tr>
+                    <td>  Tarih: </td>
+                    <td> <input type="date"> <br> <br> </td>        
+                </tr>
+                <tr>
+                    <td> </td>
+                    <td> <input type="submit" value="Gönder">  </td>            
+                </tr>
+        </table>
+</body>
+</html>
